@@ -5,8 +5,8 @@ backend:
   repo: imonnomi/simondvoracek-web
   branch: main
 
-site_url: https://simondvoracek.netlify.app
-display_url: https://simondvoracek.netlify.app
+site_url: https://test.simondvoracek.cz
+display_url: https://test.simondvoracek.cz
 media_folder: src/files
 public_folder: /files
 
