@@ -1,0 +1,36 @@
+---
+title: "The Sound Is Innocent"
+title_cs: ""
+year: 
+category: "documentary"
+format_en: "Documentary"
+format_cs: "Dokument"
+client: ""
+directors: ""
+producers: ""
+production: ""
+co_dop: ""
+camera: ""
+lenses: ""
+lead: "stills_first"
+home: false
+order: 10
+vimeo: ""
+imdb: ""
+csfd: ""
+synopsis_en: ""
+synopsis_cs: ""
+quote: ""
+quote_source: ""
+draft: false
+cover: ""
+home_image: ""
+laurels:
+  - festival: "DOK.fest München"
+    award_en: "ARRI Amira Nomination"
+    award_cs: "Nominace ARRI Amira"
+stills:
+  - image: "01.jpg"
+  - image: "02.jpg"
+  - image: "03.jpg"
+---

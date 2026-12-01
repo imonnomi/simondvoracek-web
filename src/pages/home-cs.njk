@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+permalink: "/cs/"
+lang: cs
+altUrl: "/"
+overlayHeader: true
+bodyClass: home
+---
+{% set L = t[lang] %}{% set R = routes[lang] %}
+{% include "views/home.njk" %}

@@ -1,0 +1,27 @@
+{%- set L = t[lang] -%}
+{%- set R = routes[lang] -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if env.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<title>{% if pageTitle %}{{ pageTitle }} — {% endif %}{{ settings.name }}, {{ L.dop }}</title>
+<meta name="description" content="{{ settings | loc('description', lang) }}">
+<meta property="og:title" content="{% if pageTitle %}{{ pageTitle }} — {% endif %}{{ settings.name }}">
+<meta property="og:description" content="{{ settings | loc('description', lang) }}">
+{% if altUrl %}<link rel="alternate" hreflang="{{ 'en' if lang == 'cs' else 'cs' }}" href="{{ altUrl }}">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"{{ settings.name }}","jobTitle":"Cinematographer","address":{"@type":"PostalAddress","addressLocality":"Prague","addressCountry":"CZ"}{% if settings.imdb or settings.csfd or settings.vimeo %},"sameAs":[{% set comma = joiner(",") %}{% for u in [settings.imdb, settings.csfd, settings.vimeo, settings.instagram] %}{% if u %}{{ comma() }}"{{ u }}"{% endif %}{% endfor %}]{% endif %}}</script>
+</head>
+<body class="{{ bodyClass }}">
+{% include "partials/header.njk" %}
+<main>
+{{ content | safe }}
+</main>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

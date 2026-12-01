@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "key": "narrative", "en": "narrative", "cs": "hrane" },
+    { "key": "documentary", "en": "documentary", "cs": "dokumenty" },
+    { "key": "commercials", "en": "commercials", "cs": "reklamy" }
+  ],
+  "en": { "home": "/", "work": "/work/", "project": "/work/", "about": "/about/", "cat": "/" },
+  "cs": { "home": "/cs/", "work": "/cs/prace/", "project": "/cs/prace/", "about": "/cs/o-mne/", "cat": "/cs/" }
+}

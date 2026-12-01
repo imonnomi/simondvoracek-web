@@ -1,0 +1,30 @@
+<section class="about">
+  <div class="portrait">{% if about.portrait %}{% picture about.portrait, '', settings.name, "(min-width: 900px) 460px, 100vw" %}{% else %}<div class="img-missing"></div>{% endif %}</div>
+  <div class="about-text">
+    <h1 class="label">{{ L.about | upper }}</h1>
+    <p class="lead">{{ about | loc('lead', lang) }}</p>
+    <div class="bio">{{ (about | loc('bio', lang)) | paragraphs | safe }}</div>
+    {% if about.cv %}<a class="btn" href="{{ about.cv }}" target="_blank" rel="noopener">{{ L.cv | upper }}</a>{% endif %}
+  </div>
+</section>
+{% if about.awards and about.awards.length %}
+<section class="pad">
+  <h2 class="label">{{ L.awards | upper }}</h2>
+  <ul class="awards">
+    {% for a in about.awards %}<li><span class="muted">{{ a.project }}</span><span>{{ a | loc('text', lang) }}</span></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+<section class="pad" id="contact">
+  <h2 class="label">{{ L.contact | upper }}</h2>
+  <div class="contact">
+    <div><span class="small muted">{{ L.direct | upper }}</span>
+      {% if settings.email %}<a href="mailto:{{ settings.email }}">{{ settings.email }}</a>{% endif %}
+      {% if settings.phone %}<a href="tel:{{ settings.phone | replace(' ', '') }}">{{ settings.phone }}</a>{% endif %}
+      <span>{{ settings | loc('city', lang) }}</span></div>
+    <div><span class="small muted">AČK</span><span>{{ L.ackName }}</span><a class="muted" href="{{ settings.ack_url }}" target="_blank" rel="noopener">{{ L.ackLink }} ↗</a></div>
+  </div>
+  <div class="socials">
+    {% for name, url in {"Vimeo": settings.vimeo, "Instagram": settings.instagram, "IMDb": settings.imdb, "ČSFD": settings.csfd} %}{% if url %}<a href="{{ url }}" target="_blank" rel="noopener">{{ name }}</a>{% endif %}{% endfor %}
+  </div>
+</section>

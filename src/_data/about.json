@@ -1,0 +1,17 @@
+{
+  "portrait": "",
+  "cv": "",
+  "lead_en": "Šimon Dvořáček is a Prague-based cinematographer shooting feature films, TV series, documentaries and commercials.",
+  "lead_cs": "Šimon Dvořáček je pražský kameraman. Natáčí hrané filmy, seriály, dokumenty a reklamy.",
+  "bio_en": "[2–3 sentences: training, how you work with directors, what kind of stories and images draw you.]\n\nHis work has screened at Locarno, Karlovy Vary, IDFA, SXSW, Visions du Réel and Pingyao, and has been nominated twice for the Association of Czech Cinematographers Award.",
+  "bio_cs": "[2–3 věty: studium, jak pracuješ s režiséry, jaké příběhy a obrazy tě přitahují.]\n\nJeho filmy se uváděly v Locarnu, Karlových Varech, na IDFA, SXSW, Visions du Réel a v Pingyao. Dvakrát byl nominován na Cenu Asociace českých kameramanů.",
+  "awards": [
+    { "project": "Reconstruction", "text_en": "Locarno, Pardi di domani · European Film Awards nomination, Best Short", "text_cs": "Locarno, Pardi di domani · nominace na Evropskou filmovou cenu za krátký film" },
+    { "project": "Every Single Minute", "text_en": "Karlovy Vary IFF, Crystal Globe Competition — Special Jury Prize 2021 (DoP with Lukáš Milota)", "text_cs": "MFF Karlovy Vary, hlavní soutěž — Zvláštní cena poroty 2021 (kamera s Lukášem Milotou)" },
+    { "project": "Art Talent Show", "text_en": "Karlovy Vary IFF, Proxima — Grand Prix & FIPRESCI Prize · Czech Lion, Best Documentary · IDFA Luminous", "text_cs": "MFF Karlovy Vary, Proxima — Grand Prix a Cena FIPRESCI · Český lev za nejlepší dokument · IDFA Luminous" },
+    { "project": "The Sound Is Innocent", "text_en": "DOK.fest München — ARRI Amira Award nomination for cinematography", "text_cs": "DOK.fest München — nominace na ARRI Amira Award za kameru" },
+    { "project": "She Came at Night", "text_en": "AČK Award nomination, 2023", "text_cs": "Nominace na Cenu AČK, 2023" },
+    { "project": "No Big Deal", "text_en": "AČK Award nomination, 2024", "text_cs": "Nominace na Cenu AČK, 2024" },
+    { "project": "Figurant", "text_en": "SXSW 2020 — U.S. premiere, Narrative Shorts Competition", "text_cs": "SXSW 2020 — americká premiéra, soutěž krátkých hraných filmů" }
+  ]
+}

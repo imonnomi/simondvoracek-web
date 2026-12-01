@@ -1,0 +1,18 @@
+{%- set navHtml -%}
+{% for c in routes.categories %}
+<a href="{{ R.cat }}{{ c[lang] }}/"{% if activeCat == c.key %} class="is-active" aria-current="page"{% endif %}>{{ L[c.key] | upper }}</a>
+{% endfor %}
+<a href="{{ R.about }}"{% if activeCat == 'about' %} class="is-active" aria-current="page"{% endif %}>{{ L.about | upper }}</a>
+<span class="lang">{% if lang == 'en' %}<span class="on">EN</span> / <a href="{{ altUrl or '/cs/' }}" hreflang="cs" lang="cs">CZ</a>{% else %}<a href="{{ altUrl or '/' }}" hreflang="en" lang="en">EN</a> / <span class="on">CZ</span>{% endif %}</span>
+{%- endset -%}
+<header class="site-header{% if overlayHeader %} is-overlay{% endif %}">
+  <a class="brand" href="{{ R.home }}">
+    <span class="brand-name">ŠIMON DVOŘÁČEK</span>
+    <span class="brand-role">{{ L.dop }}</span>
+  </a>
+  <nav class="nav-full" aria-label="Main">{{ navHtml | safe }}</nav>
+  <details class="nav-burger">
+    <summary aria-label="{{ L.menu }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></summary>
+    <nav class="panel" aria-label="Main">{{ navHtml | safe }}</nav>
+  </details>
+</header>

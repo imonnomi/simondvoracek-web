@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.projects
+  size: 1
+  alias: project
+permalink: "/cs/prace/{{ project.page.fileSlug }}/"
+lang: cs
+eleventyComputed:
+  altUrl: "/work/{{ project.page.fileSlug }}/"
+  activeCat: "{{ project.data.category }}"
+  pageTitle: "{{ project.data.title_cs if lang == 'cs' and project.data.title_cs else project.data.title }}"
+---
+{% set L = t[lang] %}{% set R = routes[lang] %}
+{% include "views/project.njk" %}

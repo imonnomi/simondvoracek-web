@@ -1,0 +1,73 @@
+{%- set d = project.data -%}
+{%- set slug = project.page.fileSlug -%}
+{%- set lead = d.lead or 'stills_first' -%}
+{%- set vid = d.vimeo | vimeoId -%}
+{%- set stills = d.stills or [] -%}
+{%- set nb = collections.projects | neighbours(slug) -%}
+{% if lead != 'trailer_first' and stills.length %}
+<section class="lead-frame">
+  {% set alt = d | loc('title', lang) %}{% picture stills[0].image, slug, alt, "100vw", "", true %}
+</section>
+{% endif %}
+
+<section class="project-head">
+  <a class="label muted" href="{{ R.cat }}{% for c in routes.categories %}{% if c.key == d.category %}{{ c[lang] }}{% endif %}{% endfor %}/">← {{ L[d.category] | upper }}</a>
+  <div class="titles">
+    <h1>{{ (d | loc('title', lang)) | upper }}</h1>
+    {% if lang == 'en' and d.title_cs %}<span class="alt-title" lang="cs">{{ d.title_cs }}</span>{% elif lang == 'cs' and d.title_cs and d.title != d.title_cs %}<span class="alt-title" lang="en">{{ d.title }}</span>{% endif %}
+  </div>
+  {% if d.laurels and d.laurels.length %}
+  <div class="laurels-row">{% for l in d.laurels %}{% include "partials/laurel.njk" %}{% endfor %}</div>
+  {% endif %}
+</section>
+
+{% if lead == 'trailer_first' and vid %}
+<section class="pad"><button class="video" type="button" data-vimeo="{{ vid }}" aria-label="{{ L.play }}">{% if stills.length %}{% picture stills[0].image, slug, "", "100vw" %}{% endif %}<span class="play" aria-hidden="true"></span></button></section>
+{% endif %}
+
+<section class="project-info">
+  <div class="credits">
+    <dl>
+      {% if d | loc('format', lang) %}<dt>{{ L.format }}</dt><dd>{{ d | loc('format', lang) }}{% if d.year %} · {{ d.year }}{% endif %}</dd>{% endif %}
+      {% if d.client %}<dt>{{ L.client }}</dt><dd>{{ d.client }}</dd>{% endif %}
+      {% if d.directors %}<dt>{{ L.directors }}</dt><dd>{{ d.directors }}</dd>{% endif %}
+      {% if d.producers %}<dt>{{ L.producers }}</dt><dd>{{ d.producers }}</dd>{% endif %}
+      {% if d.production %}<dt>{{ L.production }}</dt><dd>{{ d.production }}</dd>{% endif %}
+      <dt>{{ L.role }}</dt><dd>{{ (d | loc('role', lang)) or L.roleDefault }}{% if d.co_dop %} ({{ L.coDop }} {{ d.co_dop }}){% endif %}</dd>
+      {% if d.camera %}<dt>{{ L.camera }}</dt><dd>{{ d.camera }}</dd>{% endif %}
+      {% if d.lenses %}<dt>{{ L.lenses }}</dt><dd>{{ d.lenses }}</dd>{% endif %}
+    </dl>
+    {% if d.imdb or d.csfd %}
+    <div class="ext">
+      {% if d.imdb %}<a class="btn" href="{{ d.imdb }}" rel="noopener" target="_blank">IMDb ↗</a>{% endif %}
+      {% if d.csfd %}<a class="btn" href="{{ d.csfd }}" rel="noopener" target="_blank">ČSFD ↗</a>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+  <div class="synopsis">
+    {% if d | loc('synopsis', lang) %}<p class="synopsis-text">{{ d | loc('synopsis', lang) }}</p>{% endif %}
+    {% if d.quote %}<blockquote><p>“{{ d.quote }}”</p>{% if d.quote_source %}<cite>— {{ d.quote_source }}</cite>{% endif %}</blockquote>{% endif %}
+  </div>
+</section>
+
+{% set rest = stills.slice(1) if lead != 'trailer_first' else stills %}
+{% if rest.length %}
+<section class="pad">
+  <h2 class="label">{{ L.frames | upper }}</h2>
+  <div class="frames">
+    {% asyncEach s in rest %}{% picture s.image, slug, "", "(min-width: 1200px) 33vw, (min-width: 760px) 50vw, 100vw" %}{% endeach %}
+  </div>
+</section>
+{% endif %}
+
+{% if lead == 'stills_first' and vid %}
+<section class="pad">
+  <h2 class="label">{{ L.trailer | upper }}</h2>
+  <button class="video video-small" type="button" data-vimeo="{{ vid }}" aria-label="{{ L.play }}">{% if stills.length > 1 %}{% picture stills[1].image, slug, "", "(min-width: 900px) 860px, 100vw" %}{% elif stills.length %}{% picture stills[0].image, slug, "", "(min-width: 900px) 860px, 100vw" %}{% endif %}<span class="play" aria-hidden="true"></span></button>
+</section>
+{% endif %}
+
+<nav class="prevnext" aria-label="More projects">
+  <a href="{{ R.project }}{{ nb.prev.page.fileSlug }}/"><span class="label muted">← {{ L.prev | upper }}</span><span>{{ nb.prev.data | loc('title', lang) }}</span></a>
+  <a class="right" href="{{ R.project }}{{ nb.next.page.fileSlug }}/"><span class="label muted">{{ L.next | upper }} →</span><span>{{ nb.next.data | loc('title', lang) }}</span></a>
+</nav>

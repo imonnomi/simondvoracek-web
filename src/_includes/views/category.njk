@@ -1,0 +1,10 @@
+<section class="work">
+  <div class="work-head">
+    <h1 class="label">{{ heading | upper }}</h1>
+    {% if activeCat %}<a class="label muted" href="{{ R.work }}">{{ L.showAll | upper }}</a>{% endif %}
+  </div>
+  <div class="grid">
+    {% asyncEach p in items %}{% include "partials/card.njk" %}{% endeach %}
+  </div>
+</section>
+{% include "partials/footer.njk" %}

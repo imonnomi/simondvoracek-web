@@ -1,0 +1,130 @@
+# Administrace webu (Sveltia CMS)
+# Po vytvoření repozitáře na GitHubu přepiš řádek "repo" na <tvuj-github-ucet>/<nazev-repozitare>.
+backend:
+  name: github
+  repo: imonnomi/simondvoracek-web
+  branch: main
+
+site_url: https://simondvoracek.netlify.app
+display_url: https://simondvoracek.netlify.app
+media_folder: src/files
+public_folder: /files
+
+collections:
+  - name: projects
+    label: Projekty
+    label_singular: Projekt
+    description: "Každý projekt má vlastní složku s fotkami. První fotka ve „Stills“ je hlavní obraz projektu."
+    folder: src/projects
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{title}}"
+    summary: "{{title}} · {{year}} · {{category}}{{draft | ternary(' · KONCEPT', '')}}"
+    sortable_fields: [title, year, category]
+    view_filters:
+      - { label: Hrané, field: category, pattern: narrative }
+      - { label: Dokumenty, field: category, pattern: documentary }
+      - { label: Reklamy, field: category, pattern: commercials }
+      - { label: Koncepty (nezveřejněné), field: draft, pattern: true }
+    fields:
+      - { name: title, label: "Název (EN)", widget: string }
+      - { name: title_cs, label: "Název (CZ)", widget: string, required: false, hint: "Nech prázdné, pokud je stejný jako anglický." }
+      - { name: year, label: Rok, widget: number, value_type: int, required: false }
+      - name: category
+        label: Kategorie
+        widget: select
+        options:
+          - { label: "Hrané (Narrative)", value: narrative }
+          - { label: "Dokument (Documentary)", value: documentary }
+          - { label: "Reklama / videoklip (Commercials)", value: commercials }
+      - { name: format_en, label: "Formát (EN)", widget: string, required: false, hint: "Např. Feature · 85′ nebo TV Series · 6 × 25′" }
+      - { name: format_cs, label: "Formát (CZ)", widget: string, required: false, hint: "Např. Celovečerní film · 85′" }
+      - { name: client, label: "Klient (u reklam)", widget: string, required: false }
+      - { name: directors, label: Režie, widget: string, required: false }
+      - { name: producers, label: Producenti, widget: string, required: false }
+      - { name: production, label: "Produkce (společnost)", widget: string, required: false }
+      - { name: co_dop, label: "Spolu-kameraman", widget: string, required: false }
+      - { name: camera, label: Kamera (technika), widget: string, required: false }
+      - { name: lenses, label: Optika, widget: string, required: false }
+      - name: lead
+        label: "Co je nahoře na stránce projektu"
+        widget: select
+        default: stills_first
+        options:
+          - { label: "Stills nahoře, trailer dole", value: stills_first }
+          - { label: "Trailer nahoře", value: trailer_first }
+          - { label: "Jen stills (bez traileru)", value: stills_only }
+      - { name: vimeo, label: "Trailer (odkaz na Vimeo)", widget: string, required: false }
+      - { name: imdb, label: "IMDb (odkaz)", widget: string, required: false }
+      - { name: csfd, label: "ČSFD (odkaz)", widget: string, required: false }
+      - { name: synopsis_en, label: "Popis (EN)", widget: text, required: false }
+      - { name: synopsis_cs, label: "Popis (CZ)", widget: text, required: false }
+      - { name: quote, label: "Citace z kritiky", widget: string, required: false }
+      - { name: quote_source, label: "Zdroj citace", widget: string, required: false }
+      - name: laurels
+        label: Vavříny (festivaly a ceny)
+        label_singular: Vavřín
+        widget: list
+        required: false
+        hint: "Na náhledu se ukážou první dva."
+        fields:
+          - { name: festival, label: "Festival (EN)", widget: string }
+          - { name: festival_cs, label: "Festival (CZ)", widget: string, required: false }
+          - { name: award_en, label: "Ocenění / sekce (EN)", widget: string }
+          - { name: award_cs, label: "Ocenění / sekce (CZ)", widget: string, required: false }
+      - name: stills
+        label: Stills
+        label_singular: Still
+        widget: list
+        hint: "Přetažením změníš pořadí. První je hlavní obraz."
+        fields:
+          - { name: image, label: Obrázek, widget: image }
+      - { name: cover, label: "Jiný náhled do mřížky (volitelné)", widget: image, required: false }
+      - { name: home, label: "Ukázat na homepage", widget: boolean, default: false }
+      - { name: home_image, label: "Jiný obraz pro homepage (volitelné)", widget: image, required: false }
+      - { name: order, label: "Pořadí v rámci roku (menší = dřív)", widget: number, value_type: int, default: 10, required: false }
+      - { name: draft, label: "Koncept (nezveřejňovat)", widget: boolean, default: false }
+
+  - name: pages
+    label: Stránky a nastavení
+    files:
+      - name: about
+        label: "O mně (About)"
+        file: src/_data/about.json
+        format: json
+        fields:
+          - { name: portrait, label: Portrét, widget: image, required: false }
+          - { name: cv, label: "CV (PDF)", widget: file, required: false }
+          - { name: lead_en, label: "Úvodní věta (EN)", widget: text }
+          - { name: lead_cs, label: "Úvodní věta (CZ)", widget: text }
+          - { name: bio_en, label: "Bio (EN)", widget: text, hint: "Odstavce odděl prázdným řádkem." }
+          - { name: bio_cs, label: "Bio (CZ)", widget: text }
+          - name: awards
+            label: Festivaly a ocenění
+            widget: list
+            fields:
+              - { name: project, label: Projekt, widget: string }
+              - { name: text_en, label: "Text (EN)", widget: string }
+              - { name: text_cs, label: "Text (CZ)", widget: string }
+      - name: settings
+        label: "Kontakty a nastavení"
+        file: src/_data/settings.json
+        format: json
+        fields:
+          - { name: name, label: Jméno, widget: string }
+          - { name: email, label: E-mail, widget: string, required: false }
+          - { name: phone, label: Telefon, widget: string, required: false }
+          - { name: city_en, label: "Město (EN)", widget: string }
+          - { name: city_cs, label: "Město (CZ)", widget: string }
+          - { name: ack_url, label: "Profil AČK (odkaz)", widget: string, required: false }
+          - { name: vimeo, label: Vimeo, widget: string, required: false }
+          - { name: instagram, label: Instagram, widget: string, required: false }
+          - { name: imdb, label: "IMDb (profil)", widget: string, required: false }
+          - { name: csfd, label: "ČSFD (profil)", widget: string, required: false }
+          - { name: slide_seconds, label: "Homepage: sekund na snímek", widget: number, value_type: int, default: 5 }
+          - { name: description_en, label: "Popis pro Google (EN)", widget: text }
+          - { name: description_cs, label: "Popis pro Google (CZ)", widget: text }

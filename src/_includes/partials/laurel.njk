@@ -1,0 +1,8 @@
+<div class="laurel">
+  <img src="/assets/img/leaf-left.svg" alt="" width="31" height="72">
+  <div class="laurel-text">
+    <span class="laurel-top">{{ (l.festival_cs if lang == 'cs' and l.festival_cs else l.festival) | upper }}</span>
+    <span class="laurel-bottom">{{ (l.award_cs if lang == 'cs' and l.award_cs else l.award_en) }}</span>
+  </div>
+  <img src="/assets/img/leaf-right.svg" alt="" width="31" height="72">
+</div>

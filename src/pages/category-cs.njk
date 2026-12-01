@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: routes.categories
+  size: 1
+  alias: cat
+permalink: "/cs/{{ cat.cs }}/"
+lang: cs
+eleventyComputed:
+  altUrl: "/{{ cat.en }}/"
+  activeCat: "{{ cat.key }}"
+  pageTitle: "{{ t[lang][cat.key] }}"
+---
+{% set L = t[lang] %}{% set R = routes[lang] %}{% set heading = L[cat.key] %}{% set items = collections.projects | byCategory(cat.key) %}
+{% include "views/category.njk" %}

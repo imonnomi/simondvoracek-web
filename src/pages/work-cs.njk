@@ -1,0 +1,8 @@
+---
+layout: layouts/base.njk
+permalink: "/cs/prace/"
+lang: cs
+altUrl: "/work/"
+---
+{% set L = t[lang] %}{% set R = routes[lang] %}{% set heading = L.all %}{% set items = collections.projects %}{% set activeCat = false %}
+{% include "views/category.njk" %}
