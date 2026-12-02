@@ -132,7 +132,8 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 .awards { margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; }
 .awards li { display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 10px 0; }
 .awards li > span:first-child { flex: 0 0 120px; }
-.cv-h { margin: 32px 0 4px; font-weight: 400; letter-spacing: .08em; }
+.cv-h { margin: 64px 0 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; color: var(--fg); }
+#cv .label + .cv-h { margin-top: 36px; }
 .awards.cv li { padding: 6px 0; }
 .awards li > span:last-child { flex: 1 1 300px; }
 .contact { display: flex; flex-wrap: wrap; gap: 40px 96px; font-size: 15px; line-height: 1.7; }

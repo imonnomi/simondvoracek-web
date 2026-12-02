@@ -19,7 +19,7 @@
 <section class="pad" id="cv">
   <h2 class="label">{{ L.cvTitle | upper }}</h2>
   {% for sec in about.cv_sections %}
-  <h3 class="small muted cv-h">{{ sec | loc('heading', lang) | upper }}</h3>
+  <h3 class="cv-h">{{ sec | loc('heading', lang) | upper }}</h3>
   <ul class="awards cv">
     {% for i in sec.items %}<li><span class="muted">{{ i.year }}</span><span>{{ i.title }} <span class="muted">— {{ i.credit }}</span></span></li>{% endfor %}
   </ul>
