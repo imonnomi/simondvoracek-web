@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt14950380/"
+csfd: "https://www.csfd.cz/film/1046311-kazda-minuta-zivota/"
 synopsis_en: "Lenka and Michal schedule every minute of their four-year-old son's life to make him a top athlete and a good person. Are they doing too much?"
 synopsis_cs: "Lenka a Michal plánují každou minutu života svého čtyřletého syna, aby z něj vychovali vrcholového sportovce a dobrého člověka. Nedělají toho na něj příliš?"
 quote: ""

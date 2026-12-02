@@ -16,8 +16,8 @@ lead: "stills_first"
 home: true
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt29256436/"
+csfd: "https://www.csfd.cz/film/1000610-nocni-klid/"
 synopsis_en: "A respected middle-aged man notices a minor incident at an airport. After a confrontation in the restrooms, a vague sense of threat turns into an obsession with exposing and stopping it."
 synopsis_cs: "Vážený muž středního věku si na letišti všimne drobného incidentu. Po konfrontaci na toaletách v něm neurčitý pocit ohrožení přeroste v posedlost odhalit a zastavit nebezpečí."
 quote: ""

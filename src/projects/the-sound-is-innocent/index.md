@@ -1,6 +1,6 @@
 ---
 title: "The Sound Is Innocent"
-title_cs: ""
+title_cs: "Zvuk bez viny"
 year: 2019
 category: "documentary"
 format_en: "Documentary"
@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt10340522/"
+csfd: "https://www.csfd.cz/film/715126-zvuk-bez-viny/"
 synopsis_en: ""
 synopsis_cs: ""
 quote: ""

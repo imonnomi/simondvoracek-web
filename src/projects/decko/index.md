@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt35372300/"
+csfd: "https://www.csfd.cz/film/1501995-decko/"
 synopsis_en: ""
 synopsis_cs: ""
 quote: ""

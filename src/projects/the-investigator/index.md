@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt14319484/"
+csfd: "https://www.csfd.cz/film/1247638-vysetrovatel/"
 synopsis_en: ""
 synopsis_cs: ""
 quote: ""

@@ -16,7 +16,7 @@ lead: "stills_first"
 home: true
 order: 1
 vimeo: ""
-imdb: ""
+imdb: "https://www.imdb.com/title/tt36413179/"
 csfd: ""
 synopsis_en: "Thirty years after his one hit, nineties pop star Messiah runs his mother's restaurant in a run-down neighbourhood — until a docu-soap offers him a shot at a comeback."
 synopsis_cs: "Třicet let po svém jediném hitu vede bývalá popová hvězda Messiah matčinu restauraci na periferii — dokud mu nabídka účasti v doku-soapu neslíbí návrat na výsluní."

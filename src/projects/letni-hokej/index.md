@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt9374082/"
+csfd: "https://www.csfd.cz/film/725042-letni-hokej/"
 synopsis_en: ""
 synopsis_cs: ""
 quote: ""

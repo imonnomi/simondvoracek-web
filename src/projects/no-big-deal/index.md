@@ -16,8 +16,8 @@ lead: "stills_first"
 home: true
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt33511620/"
+csfd: "https://www.csfd.cz/film/1550977-vlastne-se-nic-nestalo/"
 synopsis_en: "Two young women sell paid content on adult platforms — one to rebuild herself after a breakup, the other drifting away from a modelling career. A drama with satirical edges about intimacy in the age of platforms."
 synopsis_cs: "Dvě mladé ženy prodávají placený obsah na platformách pro dospělé — jedna, aby se po rozchodu znovu našla, druhá se vzdaluje snu o modelingu. Drama se satirickým ostnem o intimitě v době platforem."
 quote: ""

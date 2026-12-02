@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt22091356/"
+csfd: "https://www.csfd.cz/film/1202191-yung-michal/"
 synopsis_en: "On Instagram, Michal is an up-and-coming rapper on the verge of a breakthrough. In reality he works in a fast-food joint in a provincial town — until one afternoon his dream unexpectedly comes true."
 synopsis_cs: "Na Instagramu je Michal začínající raper těsně před průlomem. Ve skutečnosti pracuje ve fast foodu v neznámém městě — dokud se mu jednoho odpoledne sen nečekaně nesplní."
 quote: ""

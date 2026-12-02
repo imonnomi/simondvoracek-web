@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt32214153/"
+csfd: "https://www.csfd.cz/film/1394394-prazdniny-s-brouckem/"
 synopsis_en: "A family comedy road movie: a family of four sets off for the Adriatic in a temperamental red 1972 camper van nicknamed Brouček — and the trip takes far longer than planned."
 synopsis_cs: "Rodinná komedie na cestách: čtyřčlenná rodina vyráží k Jadranu ve vrtošivém červeném obytňáku z roku 1972, kterému se přezdívá Brouček — a cesta se protáhne víc, než kdokoli čekal."
 quote: ""

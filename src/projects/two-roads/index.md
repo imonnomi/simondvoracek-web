@@ -1,6 +1,6 @@
 ---
 title: "Two Roads"
-title_cs: ""
+title_cs: "Postiženi muzikou"
 year: 2019
 category: "documentary"
 format_en: "Documentary"
@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt11227492/"
+csfd: "https://www.csfd.cz/film/781113-postizeni-muzikou/"
 synopsis_en: ""
 synopsis_cs: ""
 quote: ""

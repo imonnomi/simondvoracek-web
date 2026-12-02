@@ -16,8 +16,8 @@ lead: "stills_first"
 home: true
 order: 1
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt27988718/"
+csfd: "https://www.csfd.cz/film/1295539-prisla-v-noci/"
 synopsis_en: "A young couple's quiet routine is upended when Jirka's domineering mother turns up at their door one night — and never leaves. A familiar setup played with the tension of a horror film rather than a dark comedy."
 synopsis_cs: "Poklidný vztah mladého páru naruší Jirkova panovačná matka, která se jednou v noci objeví u dveří — a už neodejde. Známá situace vyprávěná s napětím hororu spíš než černé komedie."
 quote: ""

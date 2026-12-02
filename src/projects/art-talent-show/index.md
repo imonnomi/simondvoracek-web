@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt21448630/"
+csfd: "https://www.csfd.cz/film/1195197-zkouska-umeni/"
 synopsis_en: "Entrance exams at Prague's Academy of Fine Arts: across three studios, teachers struggle to pick the students who will shape the future of art."
 synopsis_cs: "Přijímací zkoušky na pražskou AVU: pedagogové tří ateliérů hledají studenty, kteří budou utvářet budoucnost umění. Jak ale změřit výtvarné nadání?"
 quote: ""

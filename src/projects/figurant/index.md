@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt10331680/"
+csfd: "https://www.csfd.cz/film/783116-figurant/"
 synopsis_en: ""
 synopsis_cs: ""
 quote: ""

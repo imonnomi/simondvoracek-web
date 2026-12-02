@@ -16,8 +16,8 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
-csfd: ""
+imdb: "https://www.imdb.com/title/tt8406656/"
+csfd: "https://www.csfd.cz/film/654921-rekonstrukce/"
 synopsis_en: "A 17-year-old awaiting trial in juvenile detention recalls the police reconstruction of a summer night's cruel prank that ended in a death."
 synopsis_cs: "Sedmnáctiletý mladík čekající v detenci na soud vzpomíná na policejní rekonstrukci krutého letního žertu, který skončil smrtí."
 quote: ""

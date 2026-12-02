@@ -16,7 +16,7 @@ lead: "stills_first"
 home: false
 order: 10
 vimeo: ""
-imdb: ""
+imdb: "https://www.imdb.com/title/tt22393444/"
 csfd: ""
 synopsis_en: ""
 synopsis_cs: ""
