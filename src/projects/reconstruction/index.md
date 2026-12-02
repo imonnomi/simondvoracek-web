@@ -13,7 +13,7 @@ co_dop: ""
 camera: ""
 lenses: ""
 lead: "stills_first"
-home: true
+home: false
 order: 10
 vimeo: ""
 imdb: ""

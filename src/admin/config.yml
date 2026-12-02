@@ -33,7 +33,7 @@ collections:
     fields:
       - { name: title, label: "Název (EN)", widget: string }
       - { name: title_cs, label: "Název (CZ)", widget: string, required: false, hint: "Nech prázdné, pokud je stejný jako anglický." }
-      - { name: year, label: Rok, widget: number, value_type: int, required: false }
+      - { name: year, label: Rok, widget: string, required: false, pattern: ["^[0-9]{4}$", "Rok jako čtyři číslice, např. 2025"] }
       - name: category
         label: Kategorie
         widget: select

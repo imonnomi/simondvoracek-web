@@ -1,31 +1,46 @@
 ---
 title: "Forested Future"
 title_cs: ""
-year: 
+year: 2025
 category: "documentary"
-format_en: ""
-format_cs: ""
+format_en: "Documentary · 90′"
+format_cs: "Dokument · 90′"
 client: ""
-directors: ""
-producers: ""
-production: ""
+directors: "Petr Krejčí"
+producers: "David Venables"
+production: "American Hardwood Export Council (AHEC)"
 co_dop: ""
 camera: ""
 lenses: ""
 lead: "stills_first"
-home: false
+home: true
 order: 10
 vimeo: ""
 imdb: ""
 csfd: ""
-synopsis_en: ""
-synopsis_cs: ""
+synopsis_en: "A feature documentary from the Appalachian hardwood forests of the eastern United States — foresters, artisans, ecologists and the Menominee Nation, whose lives and identities are bound up with the forests they care for."
+synopsis_cs: "Celovečerní dokument z listnatých lesů Appalačského pohoří na východě USA — o lesnících, řemeslnících, ekolozích a kmeni Menominee, jejichž životy a identita jsou s lesem, o který pečují, pevně spjaté."
 quote: ""
 quote_source: ""
-draft: true
+draft: false
 cover: ""
 home_image: ""
-laurels: []
+laurels:
+  - festival: "Ji.hlava IDFF"
+    festival_cs: "MFDF Ji.hlava"
+    award_en: "World Premiere 2025"
+    award_cs: "Světová premiéra 2025"
 stills:
   - image: "01.jpg"
+  - image: "02.jpg"
+  - image: "03.jpg"
+  - image: "04.jpg"
+  - image: "05.jpg"
+  - image: "06.jpg"
+  - image: "07.jpg"
+  - image: "08.jpg"
+  - image: "09.jpg"
+  - image: "10.jpg"
+  - image: "11.jpg"
+  - image: "12.jpg"
 ---
