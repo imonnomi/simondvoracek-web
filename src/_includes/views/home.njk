@@ -2,7 +2,7 @@
 <section class="hero" data-slideshow data-interval="{{ (settings.slide_seconds or 5) * 1000 }}">
   {% asyncEach p in slides %}
   {%- set d = p.data -%}{%- set slug = p.page.fileSlug -%}
-  <figure class="slide{% if loop.first %} is-active{% endif %}" data-title="{{ (d | loc('title', lang)) | upper }}" data-dir="{{ d.directors }}" data-href="{{ R.project }}{{ slug }}/">
+  <figure class="slide{% if loop.first %} is-active{% endif %}" data-title="{{ d | loc('title', lang) }}" data-dir="{{ d.directors }}" data-href="{{ R.project }}{{ slug }}/">
     {% set img = d | heroOf %}{% set alt = d | loc('title', lang) %}{% picture img, slug, alt, "100vw", "slide-img", loop.first %}
   </figure>
   {% endeach %}
@@ -11,7 +11,7 @@
   {%- set d0 = slides[0].data -%}
   <div class="hero-bar">
     <a class="hero-caption" href="{{ R.project }}{{ slides[0].page.fileSlug }}/" data-caption>
-      <span class="hero-title" data-caption-title>{{ (d0 | loc('title', lang)) | upper }}</span>
+      <span class="hero-title" data-caption-title>{{ d0 | loc('title', lang) }}</span>
       <span class="hero-dir" data-caption-dir>{{ d0.directors }}</span>
     </a>
     <div class="hero-nav">

@@ -13,7 +13,7 @@
 <section class="project-head">
   <a class="label muted" href="{{ R.cat }}{% for c in routes.categories %}{% if c.key == d.category %}{{ c[lang] }}{% endif %}{% endfor %}/">← {{ L[d.category] | upper }}</a>
   <div class="titles">
-    <h1>{{ (d | loc('title', lang)) | upper }}</h1>
+    <h1>{{ d | loc('title', lang) }}</h1>
     {% if lang == 'en' and d.title_cs %}<span class="alt-title" lang="cs">{{ d.title_cs }}</span>{% elif lang == 'cs' and d.title_cs and d.title != d.title_cs %}<span class="alt-title" lang="en">{{ d.title }}</span>{% endif %}
   </div>
   {% if d.laurels and d.laurels.length %}
