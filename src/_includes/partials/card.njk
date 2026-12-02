@@ -2,7 +2,7 @@
 {%- set slug = p.page.fileSlug -%}
 <a class="card" href="{{ R.project }}{{ slug }}/">
   <div class="card-image">
-    {% set img = d | coverOf %}{% set alt = d | loc('title', lang) %}{% picture img, slug, alt, "(min-width: 760px) 50vw, 100vw" %}
+    {% set img = d | coverOf %}{% set alt = d | loc('title', lang) %}{% picture img, slug, alt, "(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" %}
     <div class="card-overlay">
       <span class="card-title">{{ (d | loc('title', lang)) | upper }}</span>
       <span class="card-meta">{% if d.directors %}{{ L.directedBy | upper }} {{ d.directors | upper }}{% elif d.client %}{{ d.client | upper }}{% else %}{{ (d | loc('format', lang)) | upper }}{% endif %}</span>
