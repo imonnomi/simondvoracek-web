@@ -32,7 +32,8 @@
     "ackName": "Association of Czech Cinematographers",
     "ackLink": "Profile on ceskam.cz",
     "showFrame": "Show",
-    "cvTitle": "Filmography"
+    "cvTitle": "Filmography",
+    "directedBy": "Directed by"
   },
   "cs": {
     "dop": "Kameraman",
@@ -67,6 +68,7 @@
     "ackName": "Asociace českých kameramanů",
     "ackLink": "Profil na ceskam.cz",
     "showFrame": "Zobrazit",
-    "cvTitle": "Filmografie"
+    "cvTitle": "Filmografie",
+    "directedBy": "Režie"
   }
 }

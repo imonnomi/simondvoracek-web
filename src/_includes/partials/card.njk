@@ -2,16 +2,15 @@
 {%- set slug = p.page.fileSlug -%}
 <a class="card" href="{{ R.project }}{{ slug }}/">
   <div class="card-image">
-    {% set img = d | coverOf %}{% set alt = d | loc('title', lang) %}{% picture img, slug, alt, "(min-width: 1200px) 33vw, (min-width: 760px) 50vw, 100vw" %}
+    {% set img = d | coverOf %}{% set alt = d | loc('title', lang) %}{% picture img, slug, alt, "(min-width: 760px) 50vw, 100vw" %}
+    <div class="card-overlay">
+      <span class="card-title">{{ (d | loc('title', lang)) | upper }}</span>
+      <span class="card-meta">{% if d.directors %}{{ L.directedBy | upper }} {{ d.directors | upper }}{% elif d.client %}{{ d.client | upper }}{% else %}{{ (d | loc('format', lang)) | upper }}{% endif %}</span>
+    </div>
     {% if d.laurels and d.laurels.length %}
     <div class="card-laurels">
       {% for l in d.laurels | take(2) %}{% include "partials/laurel.njk" %}{% endfor %}
     </div>
     {% endif %}
   </div>
-  <div class="card-head">
-    <span class="card-title">{{ d | loc('title', lang) }}</span>
-    <span class="card-year">{{ d.year }}</span>
-  </div>
-  <span class="card-meta">{{ d | loc('format', lang) }}{% if d.directors %} · {{ L.dir }} {{ d.directors }}{% endif %}{% if d.co_dop %} · {{ L.coDop }} {{ d.co_dop }}{% endif %}</span>
 </a>
