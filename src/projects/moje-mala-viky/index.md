@@ -3,8 +3,8 @@ title: "Moje malá Viky"
 title_cs: ""
 year: 2027
 category: "narrative"
-format_en: "Feature · post-production"
-format_cs: "Celovečerní film · postprodukce"
+format_en: "Feature · in post-production"
+format_cs: "Celovečerní film · v postprodukci"
 client: ""
 directors: "Rozálie Kohoutová"
 producers: ""
@@ -22,7 +22,7 @@ synopsis_en: ""
 synopsis_cs: ""
 quote: ""
 quote_source: ""
-draft: true
+draft: false
 cover: ""
 home_image: ""
 laurels: []

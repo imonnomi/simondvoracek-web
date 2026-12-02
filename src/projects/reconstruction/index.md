@@ -31,10 +31,14 @@ laurels:
     award_cs: "Pardi di domani 2018"
   - festival: "European Film Awards"
     festival_cs: "Evropské filmové ceny"
-    award_en: "Nomination · Short Film"
-    award_cs: "Nominace · Krátký film"
+    award_en: "Nomination · Short Film 2019"
+    award_cs: "Nominace · Krátký film 2019"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"
   - image: "03.jpg"
----
+  - image: "04.jpg"
+  - image: "05.jpg"
+  - image: "06.jpg"
+  - image: "07.jpg"
+  - image: "08.jpg"
