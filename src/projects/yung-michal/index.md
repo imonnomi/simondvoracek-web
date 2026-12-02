@@ -38,4 +38,3 @@ stills:
   - image: "05.jpg"
   - image: "06.jpg"
   - image: "07.jpg"
----

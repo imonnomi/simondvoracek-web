@@ -37,4 +37,5 @@ stills:
   - image: "08.jpg"
   - image: "09.jpg"
   - image: "10.jpg"
----
+  - image: "11.jpg"
+  - image: "12.jpg"

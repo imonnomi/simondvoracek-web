@@ -42,4 +42,3 @@ stills:
   - image: "10.jpg"
   - image: "11.jpg"
   - image: "12.jpg"
----
