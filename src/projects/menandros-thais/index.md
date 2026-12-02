@@ -1,14 +1,14 @@
 ---
-title: "Menandros & Thais"
+title: "Menandros & Thaïs"
 title_cs: ""
-year: 
+year: 2016
 category: "narrative"
-format_en: ""
-format_cs: ""
+format_en: "Feature"
+format_cs: "Celovečerní film"
 client: ""
-directors: ""
+directors: "Ondřej Cikán, Antonín Šilar"
 producers: ""
-production: ""
+production: "Die Gruppe, Nutprodukce, FAMU"
 co_dop: ""
 camera: ""
 lenses: ""
@@ -22,10 +22,16 @@ synopsis_en: ""
 synopsis_cs: ""
 quote: ""
 quote_source: ""
-draft: true
+draft: false
 cover: ""
 home_image: ""
 laurels: []
 stills:
   - image: "01.jpg"
----
+  - image: "02.jpg"
+  - image: "03.jpg"
+  - image: "04.jpg"
+  - image: "05.jpg"
+  - image: "06.jpg"
+  - image: "07.jpg"
+  - image: "08.jpg"
