@@ -24,10 +24,11 @@
     caption.href = s.dataset.href;
     count.textContent = pad(i + 1) + " / " + pad(slides.length);
   }
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Always advance; with "reduce motion" the CSS simply drops the fade.
   const interval = Number(root.dataset.interval) || 5000;
-  function start() { if (!reduce) timer = setInterval(() => show(i + 1), interval); }
-  dots.forEach((d) => d.addEventListener("click", () => { clearInterval(timer); show(Number(d.dataset.dot)); }));
+  function start() { clearInterval(timer); timer = setInterval(() => show(i + 1), interval); }
+  dots.forEach((d) => d.addEventListener("click", () => { show(Number(d.dataset.dot)); start(); }));
+  document.addEventListener("visibilitychange", () => document.hidden ? clearInterval(timer) : start());
   start();
 })();
 
