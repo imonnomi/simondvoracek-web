@@ -26,12 +26,13 @@
     "prev": "Previous",
     "next": "Next",
     "cv": "Download CV (PDF)",
-    "awards": "Selected festivals & awards",
+    "awards": "Awards & nominations",
     "contact": "Contact",
     "direct": "Direct",
     "ackName": "Association of Czech Cinematographers",
     "ackLink": "Profile on ceskam.cz",
-    "showFrame": "Show"
+    "showFrame": "Show",
+    "cvTitle": "Filmography"
   },
   "cs": {
     "dop": "Kameraman",
@@ -60,11 +61,12 @@
     "prev": "Předchozí",
     "next": "Další",
     "cv": "Stáhnout CV (PDF)",
-    "awards": "Vybrané festivaly a ocenění",
+    "awards": "Ocenění a nominace",
     "contact": "Kontakt",
     "direct": "Přímo",
     "ackName": "Asociace českých kameramanů",
     "ackLink": "Profil na ceskam.cz",
-    "showFrame": "Zobrazit"
+    "showFrame": "Zobrazit",
+    "cvTitle": "Filmografie"
   }
 }

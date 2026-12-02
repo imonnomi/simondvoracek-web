@@ -1,14 +1,14 @@
 ---
 title: "Pod Sněžkou"
 title_cs: ""
-year: 
+year: 2027
 category: "narrative"
-format_en: ""
-format_cs: ""
+format_en: "Feature"
+format_cs: "Celovečerní film"
 client: ""
-directors: ""
+directors: "Jiří Matoušek"
 producers: ""
-production: ""
+production: "Bratři"
 co_dop: ""
 camera: ""
 lenses: ""

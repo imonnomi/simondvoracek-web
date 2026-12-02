@@ -1,12 +1,12 @@
 ---
 title: "Děcko"
 title_cs: ""
-year: 
+year: 2025
 category: "narrative"
-format_en: ""
-format_cs: ""
+format_en: "TV series · ČT"
+format_cs: "Seriál · ČT"
 client: ""
-directors: ""
+directors: "Rozálie Kohoutová, Radim Špaček"
 producers: ""
 production: ""
 co_dop: ""
@@ -22,7 +22,7 @@ synopsis_en: ""
 synopsis_cs: ""
 quote: ""
 quote_source: ""
-draft: true
+draft: false
 cover: ""
 home_image: ""
 laurels: []

@@ -1,12 +1,12 @@
 ---
 title: "The Sound Is Innocent"
 title_cs: ""
-year: 
+year: 2019
 category: "documentary"
 format_en: "Documentary"
 format_cs: "Dokument"
 client: ""
-directors: ""
+directors: "Johana Ožvold"
 producers: ""
 production: ""
 co_dop: ""

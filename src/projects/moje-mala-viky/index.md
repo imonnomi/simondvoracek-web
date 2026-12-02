@@ -1,14 +1,14 @@
 ---
 title: "Moje malá Viky"
 title_cs: ""
-year: 
+year: 2027
 category: "narrative"
-format_en: ""
-format_cs: ""
+format_en: "Feature · post-production"
+format_cs: "Celovečerní film · postprodukce"
 client: ""
-directors: ""
+directors: "Rozálie Kohoutová"
 producers: ""
-production: ""
+production: "Punk Films"
 co_dop: ""
 camera: ""
 lenses: ""

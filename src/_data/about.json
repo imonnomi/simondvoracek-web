@@ -3,15 +3,299 @@
   "cv": "",
   "lead_en": "Šimon Dvořáček is a Prague-based cinematographer shooting feature films, TV series, documentaries and commercials.",
   "lead_cs": "Šimon Dvořáček je pražský kameraman. Natáčí hrané filmy, seriály, dokumenty a reklamy.",
-  "bio_en": "[2–3 sentences: training, how you work with directors, what kind of stories and images draw you.]\n\nHis work has screened at Locarno, Karlovy Vary, IDFA, SXSW, Visions du Réel and Pingyao, and has been nominated twice for the Association of Czech Cinematographers Award.",
-  "bio_cs": "[2–3 věty: studium, jak pracuješ s režiséry, jaké příběhy a obrazy tě přitahují.]\n\nJeho filmy se uváděly v Locarnu, Karlových Varech, na IDFA, SXSW, Visions du Réel a v Pingyao. Dvakrát byl nominován na Cenu Asociace českých kameramanů.",
+  "bio_en": "He studied cinematography at FAMU in Prague (BcA 2013, MgA 2018) after training in photography and new media.\n\nHis work has screened at Locarno, Karlovy Vary, IDFA, SXSW, Visions du Réel and Pingyao, and has been nominated three times for the Association of Czech Cinematographers Award.",
+  "bio_cs": "Vystudoval kameru na FAMU (BcA 2013, MgA 2018), předtím fotografii a nová média na VOŠG a SPŠG.\n\nJeho filmy se uváděly v Locarnu, Karlových Varech, na IDFA, SXSW, Visions du Réel a v Pingyao. Třikrát byl nominován na Cenu Asociace českých kameramanů.",
   "awards": [
-    { "project": "Reconstruction", "text_en": "Locarno, Pardi di domani · European Film Awards nomination, Best Short", "text_cs": "Locarno, Pardi di domani · nominace na Evropskou filmovou cenu za krátký film" },
-    { "project": "Every Single Minute", "text_en": "Karlovy Vary IFF, Crystal Globe Competition — Special Jury Prize 2021 (DoP with Lukáš Milota)", "text_cs": "MFF Karlovy Vary, hlavní soutěž — Zvláštní cena poroty 2021 (kamera s Lukášem Milotou)" },
-    { "project": "Art Talent Show", "text_en": "Karlovy Vary IFF, Proxima — Grand Prix & FIPRESCI Prize · Czech Lion, Best Documentary · IDFA Luminous", "text_cs": "MFF Karlovy Vary, Proxima — Grand Prix a Cena FIPRESCI · Český lev za nejlepší dokument · IDFA Luminous" },
-    { "project": "The Sound Is Innocent", "text_en": "DOK.fest München — ARRI Amira Award nomination for cinematography", "text_cs": "DOK.fest München — nominace na ARRI Amira Award za kameru" },
-    { "project": "She Came at Night", "text_en": "AČK Award nomination, 2023", "text_cs": "Nominace na Cenu AČK, 2023" },
-    { "project": "No Big Deal", "text_en": "AČK Award nomination, 2024", "text_cs": "Nominace na Cenu AČK, 2024" },
-    { "project": "Figurant", "text_en": "SXSW 2020 — U.S. premiere, Narrative Shorts Competition", "text_cs": "SXSW 2020 — americká premiéra, soutěž krátkých hraných filmů" }
+    {
+      "year": "2025",
+      "project": "No Big Deal",
+      "text_en": "AČK Awards — nomination, Best Cinematography, TV",
+      "text_cs": "Ceny AČK — nominace, nejlepší kamera, TV"
+    },
+    {
+      "year": "2024",
+      "project": "She Came at Night",
+      "text_en": "Czech Film Critics' Awards — Best Film",
+      "text_cs": "Ceny české filmové kritiky — nejlepší film"
+    },
+    {
+      "year": "2024",
+      "project": "She Came at Night",
+      "text_en": "Czech Lion — nomination, Best Film",
+      "text_cs": "Český lev — nominace, nejlepší film"
+    },
+    {
+      "year": "2024",
+      "project": "She Came at Night",
+      "text_en": "AČK Awards — nomination, Best Cinematography, Narrative",
+      "text_cs": "Ceny AČK — nominace, nejlepší kamera, hraný film"
+    },
+    {
+      "year": "2022",
+      "project": "Every Single Minute",
+      "text_en": "AČK Awards — nomination, Best Cinematography, Documentary",
+      "text_cs": "Ceny AČK — nominace, nejlepší kamera, dokument"
+    },
+    {
+      "year": "2021",
+      "project": "Figurant",
+      "text_en": "Jordan International Film Festival — Best Cinematography",
+      "text_cs": "Jordan International Film Festival — nejlepší kamera"
+    },
+    {
+      "year": "2020",
+      "project": "Figurant",
+      "text_en": "Loudoun Arts Film Festival — Best Narrative Short Cinematography",
+      "text_cs": "Loudoun Arts Film Festival — nejlepší kamera, krátký hraný film"
+    },
+    {
+      "year": "2019",
+      "project": "The Sound Is Innocent",
+      "text_en": "DOK.fest München — nomination, ARRI Amira Award",
+      "text_cs": "DOK.fest München — nominace, ARRI Amira Award"
+    },
+    {
+      "year": "2018",
+      "project": "Reconstruction",
+      "text_en": "Kamera Oko — nomination, Best Cinematography",
+      "text_cs": "Kamera Oko — nominace, nejlepší kamera"
+    }
+  ],
+  "cv_sections": [
+    {
+      "heading_en": "Feature films",
+      "heading_cs": "Hrané filmy",
+      "items": [
+        {
+          "year": "2027",
+          "title": "Moje malá Viky",
+          "credit": "dir. Rozálie Kohoutová · Punk Films · post-production"
+        },
+        {
+          "year": "2027",
+          "title": "How Soon Is Tomorrow",
+          "credit": "dir. Adéla Komrzý · Marina Films · post-production"
+        },
+        {
+          "year": "2027",
+          "title": "Pod Sněžkou",
+          "credit": "dir. Jiří Matoušek · Bratři"
+        },
+        {
+          "year": "2024",
+          "title": "Prázdniny s Broučkem",
+          "credit": "dir. Jiří Matoušek · Bratři"
+        },
+        {
+          "year": "2024",
+          "title": "Noční klid",
+          "credit": "dir. Michal Hogenauer · Sirius Film"
+        },
+        {
+          "year": "2023",
+          "title": "Přišla v noci",
+          "credit": "dir. Jan Vejnar, Tomáš Pavlíček · Bratři"
+        },
+        {
+          "year": "2017",
+          "title": "Všechno bude fajn",
+          "credit": "dir. Robin Kvapil · První veřejnoprávní"
+        },
+        {
+          "year": "2016",
+          "title": "Menandros und Thaïs",
+          "credit": "dir. Ondřej Cikán, Antonín Šilar · Die Gruppe, Nutprodukce, FAMU"
+        },
+        {
+          "year": "2014",
+          "title": "Nevina",
+          "credit": "dir. Petra Tejnorová · live cinema project"
+        }
+      ]
+    },
+    {
+      "heading_en": "TV & online series",
+      "heading_cs": "Seriály",
+      "items": [
+        {
+          "year": "2027",
+          "title": "GOAT",
+          "credit": "dir. Jan Vejnar, Adina Šulcová · ČT"
+        },
+        {
+          "year": "2025",
+          "title": "Messiah Superstar",
+          "credit": "dir. Felix Stienz · Joyn"
+        },
+        {
+          "year": "2025",
+          "title": "Děcko",
+          "credit": "dir. Rozálie Kohoutová, Radim Špaček · ČT"
+        },
+        {
+          "year": "2024",
+          "title": "Vlastně se nic nestalo",
+          "credit": "dir. Jan Vejnar · ČT"
+        },
+        {
+          "year": "2020",
+          "title": "Terapie sdílením",
+          "credit": "dir. Johana Ožvold, Jan Vejnar, Tomáš Pavlíček, Jitka Rudolfová, Luboš Kučera"
+        }
+      ]
+    },
+    {
+      "heading_en": "Documentary",
+      "heading_cs": "Dokumenty",
+      "items": [
+        {
+          "year": "2025",
+          "title": "Forested Future",
+          "credit": "dir. Petr Krejčí"
+        },
+        {
+          "year": "2022",
+          "title": "The Legend of PSH",
+          "credit": "dir. Štěpán Vodrážka, Petr Cífka"
+        },
+        {
+          "year": "2022",
+          "title": "The Investigator",
+          "credit": "dir. Viktor Portel"
+        },
+        {
+          "year": "2022",
+          "title": "Art Talent Show",
+          "credit": "dir. Adéla Komrzý, Tomáš Bojar"
+        },
+        {
+          "year": "2022",
+          "title": "Simon Schama: History of Now",
+          "credit": "dir. Hugo Macgregor · DoP, Czech shoot"
+        },
+        {
+          "year": "2021",
+          "title": "Every Single Minute",
+          "credit": "dir. Erika Hníková"
+        },
+        {
+          "year": "2019",
+          "title": "The Sound Is Innocent",
+          "credit": "dir. Johana Ožvold"
+        },
+        {
+          "year": "2019",
+          "title": "Two Roads",
+          "credit": "dir. Radovan Síbrt"
+        },
+        {
+          "year": "2019",
+          "title": "Letní hokej",
+          "credit": "dir. Rozálie Kohoutová, Tomáš Bojar"
+        },
+        {
+          "year": "2015",
+          "title": "Rok jinak",
+          "credit": "dir. Andrea Culková"
+        },
+        {
+          "year": "2015",
+          "title": "Kmeny 0",
+          "credit": "dir. Štěpán FOK Vodrážka, Jan Látal"
+        },
+        {
+          "year": "2014",
+          "title": "YOYO Means YESYES",
+          "credit": "dir. Jana Počtová"
+        },
+        {
+          "year": "2012",
+          "title": "Film o Ondreji Jajcajovi, vykradači hrobů",
+          "credit": "dir. Robin Kvapil"
+        },
+        {
+          "year": "2011",
+          "title": "Spanilé jízdy",
+          "credit": "dir. Robin Kvapil"
+        }
+      ]
+    },
+    {
+      "heading_en": "Short films",
+      "heading_cs": "Krátké filmy",
+      "items": [
+        {
+          "year": "2022",
+          "title": "Yung Michal",
+          "credit": "dir. Štěpán Vodrážka"
+        },
+        {
+          "year": "2019",
+          "title": "Figurant",
+          "credit": "dir. Jan Vejnar"
+        },
+        {
+          "year": "2018",
+          "title": "Rekonstrukce",
+          "credit": "dir. Ondřej Novák, Jiří Havlíček"
+        },
+        {
+          "year": "2016",
+          "title": "Černý dort",
+          "credit": "dir. Johana Švarcová"
+        },
+        {
+          "year": "2015",
+          "title": "Cizí příbuzní",
+          "credit": "dir. Johana Švarcová"
+        },
+        {
+          "year": "2014",
+          "title": "Smyčka",
+          "credit": "dir. Štěpán Pech"
+        },
+        {
+          "year": "2014",
+          "title": "Bajaja",
+          "credit": "dir. Anatol Vitouch, Ondřej Cikán"
+        },
+        {
+          "year": "2014",
+          "title": "Rupicapra",
+          "credit": "dir. Viera Čakanyová"
+        },
+        {
+          "year": "2013",
+          "title": "Post Bellum – Ráno",
+          "credit": "dir. Viera Čakanyová"
+        },
+        {
+          "year": "2013",
+          "title": "Ahoj, mám se dobře",
+          "credit": "dir. Johana Švarcová"
+        }
+      ]
+    },
+    {
+      "heading_en": "Education",
+      "heading_cs": "Vzdělání",
+      "items": [
+        {
+          "year": "2013–2018",
+          "title": "MgA. Cinematography",
+          "credit": "FAMU, Prague"
+        },
+        {
+          "year": "2010–2013",
+          "title": "BcA. Cinematography",
+          "credit": "FAMU, Prague"
+        },
+        {
+          "year": "2004–2008",
+          "title": "Photography and New Media",
+          "credit": "VOŠG a SPŠG, Prague"
+        }
+      ]
+    }
   ]
 }

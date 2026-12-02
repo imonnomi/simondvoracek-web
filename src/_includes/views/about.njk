@@ -11,8 +11,19 @@
 <section class="pad">
   <h2 class="label">{{ L.awards | upper }}</h2>
   <ul class="awards">
-    {% for a in about.awards %}<li><span class="muted">{{ a.project }}</span><span>{{ a | loc('text', lang) }}</span></li>{% endfor %}
+    {% for a in about.awards %}<li><span class="muted">{{ a.year }}</span><span>{{ a | loc('text', lang) }} <span class="muted">— {{ a.project }}</span></span></li>{% endfor %}
   </ul>
+</section>
+{% endif %}
+{% if about.cv_sections %}
+<section class="pad" id="cv">
+  <h2 class="label">{{ L.cvTitle | upper }}</h2>
+  {% for sec in about.cv_sections %}
+  <h3 class="small muted cv-h">{{ sec | loc('heading', lang) | upper }}</h3>
+  <ul class="awards cv">
+    {% for i in sec.items %}<li><span class="muted">{{ i.year }}</span><span>{{ i.title }} <span class="muted">— {{ i.credit }}</span></span></li>{% endfor %}
+  </ul>
+  {% endfor %}
 </section>
 {% endif %}
 <section class="pad" id="contact">

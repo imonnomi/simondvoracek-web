@@ -1,12 +1,12 @@
 ---
 title: "Simon Schama: History of Now"
 title_cs: ""
-year: 
+year: 2022
 category: "documentary"
-format_en: ""
-format_cs: ""
+format_en: "Documentary series · DoP, Czech shoot"
+format_cs: "Dokumentární série · kamera, české natáčení"
 client: ""
-directors: ""
+directors: "Hugo Macgregor"
 producers: ""
 production: ""
 co_dop: ""
@@ -22,7 +22,7 @@ synopsis_en: ""
 synopsis_cs: ""
 quote: ""
 quote_source: ""
-draft: true
+draft: false
 cover: ""
 home_image: ""
 laurels: []
