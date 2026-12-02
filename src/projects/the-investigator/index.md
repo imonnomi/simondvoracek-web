@@ -1,12 +1,12 @@
 ---
 title: "The Investigator"
-title_cs: ""
-year: 
+title_cs: "Vyšetřovatel"
+year: 2022
 category: "documentary"
-format_en: ""
-format_cs: ""
+format_en: "Documentary"
+format_cs: "Dokument"
 client: ""
-directors: ""
+directors: "Viktor Portel"
 producers: ""
 production: ""
 co_dop: ""
@@ -22,10 +22,17 @@ synopsis_en: ""
 synopsis_cs: ""
 quote: ""
 quote_source: ""
-draft: true
+draft: false
 cover: ""
 home_image: ""
 laurels: []
 stills:
   - image: "01.jpg"
----
+  - image: "02.jpg"
+  - image: "03.jpg"
+  - image: "04.jpg"
+  - image: "05.jpg"
+  - image: "06.jpg"
+  - image: "07.jpg"
+  - image: "08.jpg"
+  - image: "09.jpg"
