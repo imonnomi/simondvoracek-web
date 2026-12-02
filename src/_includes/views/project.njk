@@ -39,8 +39,8 @@
     </dl>
     {% if d.imdb or d.csfd %}
     <div class="ext">
-      {% if d.imdb %}<a class="btn" href="{{ d.imdb }}" rel="noopener" target="_blank">IMDb ↗</a>{% endif %}
-      {% if d.csfd %}<a class="btn" href="{{ d.csfd }}" rel="noopener" target="_blank">ČSFD ↗</a>{% endif %}
+      {% if d.imdb %}<a class="ext-link" href="{{ d.imdb }}" rel="noopener" target="_blank">IMDb <span aria-hidden="true">↗&#xFE0E;</span></a>{% endif %}
+      {% if d.csfd %}<a class="ext-link" href="{{ d.csfd }}" rel="noopener" target="_blank">ČSFD <span aria-hidden="true">↗&#xFE0E;</span></a>{% endif %}
     </div>
     {% endif %}
   </div>

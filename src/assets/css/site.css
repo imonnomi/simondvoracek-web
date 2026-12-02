@@ -90,10 +90,16 @@ button { font: inherit; color: inherit; }
 .laurel-text { display: flex; flex-direction: column; align-items: center; text-align: center; width: 104px; font-family: Inter, sans-serif; }
 .laurel-top { font-size: 8px; font-weight: 600; letter-spacing: 0.12em; line-height: 1.25; }
 .laurel-bottom { font-size: 8px; letter-spacing: 0.04em; line-height: 1.3; margin-top: 2px; }
-.laurels-row { display: flex; flex-wrap: wrap; gap: 16px 36px; margin-top: 12px; }
-.laurels-row .laurel img { height: 54px; }
-.laurels-row .laurel-text { width: 150px; }
-.laurels-row .laurel-top, .laurels-row .laurel-bottom { font-size: 11px; }
+.laurels-row { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 8px; }
+.laurels-row .laurel img { height: 34px; }
+.laurels-row .laurel-text { width: 112px; }
+.laurels-row .laurel-top { font-size: 8.5px; letter-spacing: 0.08em; }
+.laurels-row .laurel-bottom { font-size: 8.5px; letter-spacing: 0; color: var(--soft); }
+.ext { display: flex; flex-wrap: wrap; gap: 28px; }
+.ext-link { font-family: var(--display); font-size: 14px; font-weight: 500; letter-spacing: 0.2em; color: var(--soft); transition: color 0.2s ease; }
+.ext-link:hover { opacity: 1; color: #fff; }
+.ext-link span { display: inline-block; margin-left: 2px; transition: transform 0.2s ease; }
+.ext-link:hover span { transform: translate(2px, -2px); }
 
 /* Project */
 .lead-frame { position: relative; width: 100%; aspect-ratio: 2.39 / 1; min-height: 280px; overflow: hidden; background: #1c1c1c; }
@@ -108,7 +114,6 @@ button { font: inherit; color: inherit; }
 .credits dl { margin: 0; display: grid; grid-template-columns: 110px 1fr; gap: 12px 24px; font-size: 14px; line-height: 1.5; }
 .credits dt { color: var(--muted); }
 .credits dd { margin: 0; }
-.ext { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn { min-height: 44px; display: inline-flex; align-items: center; align-self: flex-start; padding: 0 20px; border: 1px solid #4a4a4a; font-family: var(--display); font-size: 13px; font-weight: 500; letter-spacing: 0.2em; }
 .synopsis { flex: 2 1 480px; display: flex; flex-direction: column; gap: 32px; }
 .synopsis-text { margin: 0; font-size: 20px; line-height: 1.55; font-weight: 300; max-width: 720px; }
