@@ -25,7 +25,14 @@ quote_source: ""
 draft: false
 cover: ""
 home_image: ""
-laurels: []
+laurels:
+  - festival: "Ji.hlava IDFF"
+    festival_cs: "MFDF Ji.hlava"
+    award_en: "Opus Bonum 2022"
+    award_cs: "Opus Bonum 2022"
+  - festival: "FIPADOC"
+    award_en: "European Stories 2023"
+    award_cs: "European Stories 2023"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"

@@ -25,7 +25,14 @@ quote_source: ""
 draft: false
 cover: ""
 home_image: ""
-laurels: []
+laurels:
+  - festival: "Ji.hlava IDFF"
+    festival_cs: "MFDF Ji.hlava"
+    award_en: "Audience Award 2019"
+    award_cs: "Cena diváků 2019"
+  - festival: "Bosifest"
+    award_en: "Grand Prix 2020"
+    award_cs: "Grand Prix 2020"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"

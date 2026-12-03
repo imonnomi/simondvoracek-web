@@ -32,6 +32,9 @@ laurels:
     festival_cs: "Cena AČK"
     award_en: "Nomination · Cinematography"
     award_cs: "Nominace · Kamera"
+  - festival: "Serial Killer"
+    award_en: "Official Selection 2024"
+    award_cs: "Oficiální výběr 2024"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"

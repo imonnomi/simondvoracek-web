@@ -29,6 +29,12 @@ laurels:
   - festival: "SXSW"
     award_en: "Official Selection 2020"
     award_cs: "Oficiální výběr 2020"
+  - festival: "Palm Springs ShortFest"
+    award_en: "Competition 2020"
+    award_cs: "Soutěž 2020"
+  - festival: "Jordan IFF"
+    award_en: "Best Cinematography 2021"
+    award_cs: "Nejlepší kamera 2021"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"

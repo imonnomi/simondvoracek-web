@@ -25,7 +25,11 @@ quote_source: ""
 draft: false
 cover: ""
 home_image: ""
-laurels: []
+laurels:
+  - festival: "Karlovy Vary IFF"
+    festival_cs: "MFF Karlovy Vary"
+    award_en: "Audience Award 2022"
+    award_cs: "Cena diváků 2022"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"

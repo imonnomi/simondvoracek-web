@@ -37,10 +37,34 @@
       "text_cs": "Ceny AČK — nominace, nejlepší kamera, dokument"
     },
     {
+      "year": "2022",
+      "project": "PSH Neverending Story",
+      "text_en": "Karlovy Vary IFF — Audience Award",
+      "text_cs": "MFF Karlovy Vary — Cena diváků"
+    },
+    {
+      "year": "2022",
+      "project": "Art Talent Show",
+      "text_en": "Karlovy Vary IFF — Proxima Grand Prix",
+      "text_cs": "MFF Karlovy Vary — Hlavní cena Proxima"
+    },
+    {
+      "year": "2022",
+      "project": "Art Talent Show",
+      "text_en": "Czech Lion — Best Documentary",
+      "text_cs": "Český lev — nejlepší dokument"
+    },
+    {
       "year": "2021",
       "project": "Figurant",
       "text_en": "Jordan International Film Festival — Best Cinematography",
       "text_cs": "Jordan International Film Festival — nejlepší kamera"
+    },
+    {
+      "year": "2021",
+      "project": "Every Single Minute",
+      "text_en": "Karlovy Vary IFF — Special Jury Prize",
+      "text_cs": "MFF Karlovy Vary — Zvláštní cena poroty"
     },
     {
       "year": "2020",
@@ -53,6 +77,18 @@
       "project": "The Sound Is Innocent",
       "text_en": "DOK.fest München — nomination, ARRI Amira Award",
       "text_cs": "DOK.fest München — nominace, ARRI Amira Award"
+    },
+    {
+      "year": "2019",
+      "project": "Two Roads",
+      "text_en": "Ji.hlava IDFF — Audience Award",
+      "text_cs": "MFDF Ji.hlava — Cena diváků"
+    },
+    {
+      "year": "2019",
+      "project": "Reconstruction",
+      "text_en": "European Film Awards — nomination, European Short Film",
+      "text_cs": "Evropské filmové ceny — nominace, krátký film"
     },
     {
       "year": "2018",

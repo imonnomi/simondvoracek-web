@@ -34,6 +34,9 @@ laurels:
     festival_cs: "Český lev"
     award_en: "Best Documentary"
     award_cs: "Nejlepší dokument"
+  - festival: "IDFA"
+    award_en: "Official Selection 2022"
+    award_cs: "Oficiální výběr 2022"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"
