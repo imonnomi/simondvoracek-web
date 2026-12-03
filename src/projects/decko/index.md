@@ -25,7 +25,11 @@ quote_source: ""
 draft: false
 cover: ""
 home_image: ""
-laurels: []
+laurels:
+  - festival: "Czech Lion"
+    festival_cs: "Český lev"
+    award_en: "2 Nominations · Acting 2026"
+    award_cs: "2 nominace · herectví 2026"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"
