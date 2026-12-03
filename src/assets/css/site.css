@@ -140,7 +140,7 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 .prevnext .right { align-items: flex-end; text-align: right; }
 
 /* About */
-.about { display: flex; flex-wrap: wrap; gap: 48px 80px; padding: 72px var(--gutter); }
+.about { display: flex; flex-wrap: wrap; gap: 48px 80px; padding: 8px var(--gutter) 72px; }
 .portrait { flex: 1 1 320px; max-width: 460px; }
 .portrait img, .portrait .img-missing { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .about-text { flex: 2 1 480px; display: flex; flex-direction: column; gap: 28px; max-width: 760px; }
@@ -166,6 +166,7 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 
 @media (max-width: 600px) {
   .site-header { padding-top: 20px; padding-bottom: 14px; }
+  .about { padding: 0 var(--edge) 56px; gap: 36px; }
   .lead { font-size: 21px; }
   .synopsis-text { font-size: 18px; }
   .awards { font-size: 12px; line-height: 1.45; }
