@@ -5,7 +5,7 @@
   <div class="grid comm">
     {% asyncEach c in commercials.items %}<figure class="card comm-item">
       <div class="card-image">{% picture c.image, '', c.brand or settings.name, "(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" %}
-        {% if c.brand %}<div class="card-overlay"><span class="card-title">{{ c.brand | upper }}</span>{% if c.credit %}<span class="card-meta">{{ c.credit | upper }}</span>{% endif %}</div>{% endif %}
+        {% if c.brand %}<div class="card-overlay"><span class="card-title">{{ c.brand | upper }}{% if c.title %} / {{ c.title | upper }}{% endif %}</span>{% if c.director %}<span class="card-meta">{{ (L.directedBy + ' ' + c.director) | upper }}</span>{% endif %}</div>{% endif %}
       </div>
       {% if c.vimeo %}<a class="ext-link comm-play" href="{{ c.vimeo }}" target="_blank" rel="noopener">{{ L.watch or 'Watch' }} <span aria-hidden="true">↗&#xFE0E;</span></a>{% endif %}
     </figure>{% endeach %}

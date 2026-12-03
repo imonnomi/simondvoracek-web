@@ -4,91 +4,106 @@
     {
       "image": "/files/commercials/01.jpg",
       "brand": "Škoda",
-      "credit": "",
+      "title": "SUV",
+      "director": "Pavel Soukup",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/02.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Penny",
+      "title": "",
+      "director": "Štěpán FOK Vodrážka",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/03.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Český lev",
+      "title": "",
+      "director": "Štěpán FOK Vodrážka",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/04.jpg",
       "brand": "",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/05.jpg",
       "brand": "",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/06.jpg",
       "brand": "",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/07.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Staropramen",
+      "title": "Cool",
+      "director": "Štěpán FOK Vodrážka",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/08.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Aukro",
+      "title": "",
+      "director": "Štěpán FOK Vodrážka",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/09.jpg",
       "brand": "Zonky",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/10.jpg",
       "brand": "",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/11.jpg",
       "brand": "",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/12.jpg",
       "brand": "",
-      "credit": "",
+      "title": "",
+      "director": "",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/13.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Kaufland",
+      "title": "Card",
+      "director": "Pavel Soukup",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/14.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Billa",
+      "title": "Sigg",
+      "director": "Štěpán FOK Vodrážka",
       "vimeo": ""
     },
     {
       "image": "/files/commercials/15.jpg",
-      "brand": "",
-      "credit": "",
+      "brand": "Müllermilch",
+      "title": "",
+      "director": "Adam Vopička",
       "vimeo": ""
     }
   ]

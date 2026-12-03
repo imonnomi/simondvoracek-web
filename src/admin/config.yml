@@ -103,11 +103,12 @@ collections:
           - name: items
             label: Stilly
             widget: list
-            summary: "{{brand}}"
+            summary: "{{brand}} {{title}}"
             fields:
               - { name: image, label: Still, widget: image }
               - { name: brand, label: Značka, widget: string, required: false }
-              - { name: credit, label: "Režie / produkce", widget: string, required: false }
+              - { name: title, label: "Název spotu", widget: string, required: false }
+              - { name: director, label: Režie, widget: string, required: false }
               - { name: vimeo, label: "Vimeo odkaz", widget: string, required: false }
       - name: about
         label: "O mně (About)"
