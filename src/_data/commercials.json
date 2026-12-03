@@ -9,13 +9,6 @@
       "vimeo": ""
     },
     {
-      "image": "/files/commercials/02.jpg",
-      "brand": "Penny",
-      "title": "",
-      "director": "Štěpán FOK Vodrážka",
-      "vimeo": ""
-    },
-    {
       "image": "/files/commercials/03.jpg",
       "brand": "Český lev",
       "title": "",
@@ -23,14 +16,35 @@
       "vimeo": ""
     },
     {
-      "image": "/files/commercials/04.jpg",
+      "image": "/files/commercials/13.jpg",
+      "brand": "Kaufland",
+      "title": "Card",
+      "director": "Pavel Soukup",
+      "vimeo": ""
+    },
+    {
+      "image": "/files/commercials/02.jpg",
+      "brand": "Penny",
+      "title": "",
+      "director": "Štěpán FOK Vodrážka",
+      "vimeo": ""
+    },
+    {
+      "image": "/files/commercials/08.jpg",
+      "brand": "Aukro",
+      "title": "",
+      "director": "Štěpán FOK Vodrážka",
+      "vimeo": ""
+    },
+    {
+      "image": "/files/commercials/05.jpg",
       "brand": "",
       "title": "",
       "director": "",
       "vimeo": ""
     },
     {
-      "image": "/files/commercials/05.jpg",
+      "image": "/files/commercials/04.jpg",
       "brand": "",
       "title": "",
       "director": "",
@@ -47,13 +61,6 @@
       "image": "/files/commercials/07.jpg",
       "brand": "Staropramen",
       "title": "Cool",
-      "director": "Štěpán FOK Vodrážka",
-      "vimeo": ""
-    },
-    {
-      "image": "/files/commercials/08.jpg",
-      "brand": "Aukro",
-      "title": "",
       "director": "Štěpán FOK Vodrážka",
       "vimeo": ""
     },
@@ -76,20 +83,6 @@
       "brand": "",
       "title": "",
       "director": "",
-      "vimeo": ""
-    },
-    {
-      "image": "/files/commercials/12.jpg",
-      "brand": "",
-      "title": "",
-      "director": "",
-      "vimeo": ""
-    },
-    {
-      "image": "/files/commercials/13.jpg",
-      "brand": "Kaufland",
-      "title": "Card",
-      "director": "Pavel Soukup",
       "vimeo": ""
     },
     {
