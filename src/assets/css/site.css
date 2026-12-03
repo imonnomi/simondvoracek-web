@@ -76,7 +76,7 @@ html:has(.nav-burger[open]) { overflow: hidden; }
 .hero-count { font-family: var(--display); font-size: 12px; letter-spacing: 0.16em; color: var(--soft); min-width: 48px; text-align: right; }
 
 /* Work grid */
-.work { padding: 16px var(--edge) 96px; }
+.work { padding: 0 var(--edge) 96px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .card { display: block; }
@@ -165,6 +165,7 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 .site-footer .socials { margin-top: 0; }
 
 @media (max-width: 600px) {
+  .site-header { padding-top: 20px; padding-bottom: 14px; }
   .lead { font-size: 21px; }
   .synopsis-text { font-size: 18px; }
   .awards { font-size: 12px; line-height: 1.45; }
