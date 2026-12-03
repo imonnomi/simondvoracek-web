@@ -12,7 +12,7 @@
   </a>
   <nav class="nav-full" aria-label="Main">{{ navHtml | safe }}</nav>
   <details class="nav-burger">
-    <summary aria-label="{{ L.menu }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></summary>
+    <summary aria-label="{{ L.menu }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path class="i-open" d="M3 8h18M3 16h18"/><path class="i-close" d="M5 5l14 14M19 5L5 19"/></svg></summary>
     <nav class="panel" aria-label="Main">{{ navHtml | safe }}</nav>
   </details>
 </header>

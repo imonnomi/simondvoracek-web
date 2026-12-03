@@ -86,6 +86,8 @@ collections:
       - { name: cover, label: "Jiný náhled do mřížky (volitelné)", widget: image, required: false }
       - { name: home, label: "Ukázat na homepage", widget: boolean, default: false }
       - { name: home_image, label: "Jiný obraz pro homepage (volitelné)", widget: image, required: false }
+      - { name: home_image_mobile, label: "Obraz pro homepage na mobilu na výšku (volitelné)", widget: image, required: false }
+      - { name: home_focus_mobile, label: "Výřez na mobilu: vodorovná pozice (0% = vlevo, 50% = střed, 100% = vpravo)", widget: string, required: false, default: "50%" }
       - { name: order, label: "Pořadí v rámci roku (menší = dřív)", widget: number, value_type: int, default: 10, required: false }
       - { name: draft, label: "Koncept (nezveřejňovat)", widget: boolean, default: false }
 

@@ -24,6 +24,8 @@ quote: ""
 quote_source: ""
 draft: false
 cover: ""
+home_image_mobile: "03.jpg"
+home_focus_mobile: "50%"
 home_image: ""
 laurels:
   - festival: "Pingyao IFF"

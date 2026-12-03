@@ -2,8 +2,9 @@
 <section class="hero" data-slideshow data-interval="{{ (settings.slide_seconds or 5) * 1000 }}">
   {% asyncEach p in slides %}
   {%- set d = p.data -%}{%- set slug = p.page.fileSlug -%}
-  <figure class="slide{% if loop.first %} is-active{% endif %}" data-title="{{ (d | loc('title', lang)) | upper }}" data-dir="{{ d.directors }}" data-href="{{ R.project }}{{ slug }}/">
-    {% set img = d | heroOf %}{% set alt = d | loc('title', lang) %}{% picture img, slug, alt, "100vw", "slide-img", loop.first %}
+  <figure class="slide{% if loop.first %} is-active{% endif %}{% if d.home_image_mobile %} has-tall{% endif %}" data-title="{{ (d | loc('title', lang)) | upper }}" data-dir="{{ d.directors }}" data-href="{{ R.project }}{{ slug }}/">
+    {% set img = d | heroOf %}{% set alt = d | loc('title', lang) %}<div class="slide-wide">{% picture img, slug, alt, "100vw", "slide-img", loop.first %}</div>
+    {% if d.home_image_mobile %}<div class="slide-tall" style="--focus: {{ d.home_focus_mobile or '50%' }}">{% picture d.home_image_mobile, slug, alt, "(orientation: portrait) 180vh, 100vw", "slide-img" %}</div>{% endif %}
   </figure>
   {% endeach %}
   <div class="hero-shade" aria-hidden="true"></div>

@@ -24,6 +24,8 @@ quote: ""
 quote_source: ""
 draft: false
 cover: ""
+home_image_mobile: "12.jpg"
+home_focus_mobile: "50%"
 home_image: ""
 laurels:
   - festival: "Ji.hlava IDFF"

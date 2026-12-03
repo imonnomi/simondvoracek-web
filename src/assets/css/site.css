@@ -43,7 +43,14 @@ button { font: inherit; color: inherit; }
 .nav-burger { display: none; position: relative; }
 .nav-burger summary { list-style: none; cursor: pointer; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin-top: -2px; }
 .nav-burger summary::-webkit-details-marker { display: none; }
-.panel { position: absolute; right: 0; top: 48px; display: flex; flex-direction: column; gap: 6px; padding: 18px 24px; min-width: 210px; background: rgba(8, 8, 8, 0.94); font-size: 13px; }
+.panel { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 120px 24px 60px; background: #000; font-size: 22px; letter-spacing: 0.28em; text-align: center; }
+.panel .lang { margin-top: 28px; font-size: 14px; color: var(--soft); }
+.nav-burger summary { position: relative; z-index: 60; }
+.nav-burger .i-close { display: none; }
+.nav-burger[open] .i-open { display: none; }
+.nav-burger[open] .i-close { display: inline; }
+.site-header:has(.nav-burger[open]) .brand { position: relative; z-index: 60; }
+html:has(.nav-burger[open]) { overflow: hidden; }
 @media (max-width: 1180px) {
   .nav-full { display: none; }
   .nav-burger { display: block; }
@@ -53,7 +60,7 @@ button { font: inherit; color: inherit; }
 .hero { position: relative; height: 100vh; height: 100svh; min-height: 520px; overflow: hidden; background: #111; }
 .slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 1.4s ease; }
 .slide.is-active { opacity: 1; }
-.slide picture { height: 100%; }
+.slide picture, .slide-wide { height: 100%; }
 .lead-frame picture, .card-image picture, .video picture, .portrait picture { height: 100%; }
 .slide img, .slide .img-missing { width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; }
 .hero-shade { position: absolute; left: 0; right: 0; top: 0; height: 180px; background: linear-gradient(to bottom, rgba(0,0,0,0.45), rgba(0,0,0,0)); pointer-events: none; }
@@ -179,12 +186,11 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 html.lb-open { overflow: hidden; }
 @media (max-width: 640px) { .lightbox img { max-width: 100vw; max-height: calc(100vh - 120px); } .lb-prev, .lb-next { top: auto; bottom: 4px; transform: none; } }
 
-/* Phones held upright: show whole frames instead of a tall crop */
-@media (max-width: 760px) and (orientation: portrait) {
-  .site-header.is-overlay { position: relative; }
-  .hero { display: grid; align-content: center; height: auto; min-height: calc(100svh - 110px); padding-bottom: 40px; overflow: visible; background: none; }
-  .slide { position: relative; grid-area: 1 / 1; aspect-ratio: 4 / 3; inset: auto; }
-  .hero-shade { display: none; }
-  .hero-bar { position: static; grid-area: 2 / 1; padding: 14px var(--edge) 0; flex-direction: column; align-items: flex-start; gap: 6px; text-shadow: none; }
-  .hero-dots button { width: 30px; }
+/* Phones held upright: a separate vertical-friendly still per slide */
+.slide-tall { display: none; }
+.slide-tall img { object-position: var(--focus, 50%) 50%; }
+@media (max-width: 900px) and (orientation: portrait) {
+  .hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 220px; z-index: 2; background: linear-gradient(to top, rgba(0,0,0,0.55), rgba(0,0,0,0)); pointer-events: none; }
+  .slide.has-tall .slide-wide { display: none; }
+  .slide.has-tall .slide-tall { display: block; height: 100%; }
 }

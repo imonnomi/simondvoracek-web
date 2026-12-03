@@ -24,6 +24,8 @@ quote: ""
 quote_source: ""
 draft: false
 cover: ""
+home_image_mobile: "05.jpg"
+home_focus_mobile: "55%"
 home_image: ""
 laurels:
   - festival: "Karlovy Vary IFF"
