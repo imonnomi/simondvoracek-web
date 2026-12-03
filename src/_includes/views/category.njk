@@ -3,8 +3,19 @@
     <h1 class="label">{{ heading | upper }}</h1>
     {% if activeCat %}<a class="label muted" href="{{ R.work }}">{{ L.showAll | upper }}</a>{% endif %}
   </div>
-  <div class="grid">
-    {% asyncEach p in items %}{% include "partials/card.njk" %}{% endeach %}
+  {% if activeCat == 'commercials' %}
+  {% if commercials.clients.length %}<p class="clients">{% for c in commercials.clients %}<span>{{ c | upper }}</span>{% endfor %}</p>{% endif %}
+  <div class="grid comm">
+    {% asyncEach c in commercials.items %}<figure class="card comm-item">
+      <div class="card-image">{% picture c.image, '', c.brand or settings.name, "(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" %}
+        {% if c.brand %}<div class="card-overlay"><span class="card-title">{{ c.brand | upper }}</span>{% if c.credit %}<span class="card-meta">{{ c.credit | upper }}</span>{% endif %}</div>{% endif %}
+      </div>
+      {% if c.vimeo %}<a class="ext-link comm-play" href="{{ c.vimeo }}" target="_blank" rel="noopener">{{ L.watch or 'Watch' }} <span aria-hidden="true">↗&#xFE0E;</span></a>{% endif %}
+    </figure>{% endeach %}
   </div>
+  {% endif %}
+  {% if items.length %}<div class="grid">
+    {% asyncEach p in items %}{% include "partials/card.njk" %}{% endeach %}
+  </div>{% endif %}
 </section>
 {% include "partials/footer.njk" %}

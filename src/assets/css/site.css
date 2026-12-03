@@ -197,3 +197,14 @@ html.lb-open { overflow: hidden; }
   .slide.has-tall .slide-wide { display: none; }
   .slide.has-tall .slide-tall { display: block; height: 100%; }
 }
+
+/* Commercials */
+.clients { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 0 0 28px; font-family: var(--display); font-size: clamp(18px, 2vw, 30px); font-weight: 600; letter-spacing: 0.12em; }
+.comm-item { margin: 0; }
+.comm-item .card-image { cursor: zoom-in; }
+.comm-item .card-image img { filter: brightness(0.92); }
+.comm-item:hover .card-image img { filter: brightness(1); }
+.comm-item .card-overlay { opacity: 0; transition: opacity 0.4s ease; background: rgba(0,0,0,0.35); }
+.comm-item:hover .card-overlay { opacity: 1; }
+@media (hover: none) { .comm-item .card-overlay { opacity: 1; background: none; justify-content: flex-end; align-items: flex-start; padding: 10px 12px; } .comm-item .card-title { font-size: 13px; } }
+.comm-play { display: inline-block; margin-top: 6px; font-size: 12px; }

@@ -53,7 +53,7 @@ document.querySelectorAll(".nav-burger a").forEach((a) =>
 
 // Lightbox: click a still to see it large; arrows / swipe to move, Esc or click to close
 (() => {
-  const imgs = [...document.querySelectorAll(".lead-frame img, .frames img")];
+  const imgs = [...document.querySelectorAll(".lead-frame img, .frames img, .comm img")];
   if (!imgs.length) return;
   const biggest = (img) => {
     const pic = img.closest("picture");

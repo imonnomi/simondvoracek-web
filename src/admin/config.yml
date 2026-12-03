@@ -94,6 +94,21 @@ collections:
   - name: pages
     label: Stránky a nastavení
     files:
+      - name: commercials
+        label: "Reklamy (stránka Commercials)"
+        file: src/_data/commercials.json
+        format: json
+        fields:
+          - { name: clients, label: "Klienti (značky)", widget: list, required: false, hint: "Zobrazí se nahoře jako řada názvů." }
+          - name: items
+            label: Stilly
+            widget: list
+            summary: "{{brand}}"
+            fields:
+              - { name: image, label: Still, widget: image }
+              - { name: brand, label: Značka, widget: string, required: false }
+              - { name: credit, label: "Režie / produkce", widget: string, required: false }
+              - { name: vimeo, label: "Vimeo odkaz", widget: string, required: false }
       - name: about
         label: "O mně (About)"
         file: src/_data/about.json
