@@ -1,8 +1,5 @@
 <section class="work">
-  <div class="work-head">
-    <h1 class="label">{{ heading | upper }}</h1>
-    {% if activeCat %}<a class="label muted" href="{{ R.work }}">{{ L.showAll | upper }}</a>{% endif %}
-  </div>
+  <h1 class="sr-only">{{ heading }}</h1>
   {% if activeCat == 'commercials' %}
   {% if commercials.clients.length %}<p class="clients">{% for c in commercials.clients %}<span>{{ c | upper }}</span>{% endfor %}</p>{% endif %}
   <div class="grid comm">

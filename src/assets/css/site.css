@@ -77,7 +77,7 @@ html:has(.nav-burger[open]) { overflow: hidden; }
 
 /* Work grid */
 .work { padding: 16px var(--edge) 96px; }
-.work-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 32px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .card { display: block; }
 .card-image { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1c1c1c; }
@@ -202,9 +202,4 @@ html.lb-open { overflow: hidden; }
 .clients { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 0 0 28px; font-family: var(--display); font-size: clamp(18px, 2vw, 30px); font-weight: 600; letter-spacing: 0.12em; }
 .comm-item { margin: 0; }
 .comm-item .card-image { cursor: zoom-in; }
-.comm-item .card-image img { filter: brightness(0.92); }
-.comm-item:hover .card-image img { filter: brightness(1); }
-.comm-item .card-overlay { opacity: 0; transition: opacity 0.4s ease; background: rgba(0,0,0,0.35); }
-.comm-item:hover .card-overlay { opacity: 1; }
-@media (hover: none) { .comm-item .card-overlay { opacity: 1; background: none; justify-content: flex-end; align-items: flex-start; padding: 10px 12px; } .comm-item .card-title { font-size: 13px; } }
 .comm-play { display: inline-block; margin-top: 6px; font-size: 12px; }
