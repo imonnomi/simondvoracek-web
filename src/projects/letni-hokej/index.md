@@ -25,7 +25,13 @@ quote_source: ""
 draft: false
 cover: ""
 home_image: ""
-laurels: []
+laurels:
+  - festival: "Visions du Réel"
+    award_en: "World Premiere 2019"
+    award_cs: "Světová premiéra 2019"
+  - festival: "Edinburgh IFF"
+    award_en: "Official Selection 2019"
+    award_cs: "Oficiální výběr 2019"
 stills:
   - image: "01.jpg"
   - image: "02.jpg"
