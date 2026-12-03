@@ -146,7 +146,7 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 .about-text { flex: 2 1 480px; display: flex; flex-direction: column; gap: 28px; max-width: 760px; }
 .lead { margin: 0; font-size: 26px; line-height: 1.4; font-weight: 300; }
 .bio p { margin: 0 0 1em; font-size: 16px; line-height: 1.7; color: var(--soft); }
-.awards { margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; }
+.awards { font-variant-numeric: tabular-nums; margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; }
 .awards li { display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 10px 0; }
 .awards li > span:first-child { flex: 0 0 120px; }
 .cv-h { margin: 64px 0 14px; font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: 0.2em; color: var(--fg); }
@@ -171,7 +171,7 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
   .synopsis-text { font-size: 18px; }
   .awards { font-size: 12px; line-height: 1.45; }
   .awards li, .awards.cv li { flex-wrap: nowrap; gap: 12px; padding: 5px 0; }
-  .awards li > span:first-child { flex: 0 0 30px; }
+  .awards li > span:first-child { flex: 0 0 auto; min-width: 30px; white-space: nowrap; }
   .awards li > span:last-child { flex: 1 1 auto; min-width: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
