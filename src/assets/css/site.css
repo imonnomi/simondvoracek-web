@@ -167,11 +167,10 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 @media (max-width: 600px) {
   .lead { font-size: 21px; }
   .synopsis-text { font-size: 18px; }
-  .awards li > span:first-child { flex-basis: 100%; }
-  .awards.cv { font-size: 12px; line-height: 1.45; }
-  .awards.cv li { flex-wrap: nowrap; gap: 12px; padding: 5px 0; }
-  .awards.cv li > span:first-child { flex: 0 0 30px; }
-  .awards.cv li > span:last-child { flex: 1 1 auto; min-width: 0; }
+  .awards { font-size: 12px; line-height: 1.45; }
+  .awards li, .awards.cv li { flex-wrap: nowrap; gap: 12px; padding: 5px 0; }
+  .awards li > span:first-child { flex: 0 0 30px; }
+  .awards li > span:last-child { flex: 1 1 auto; min-width: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .slide { transition: none; }
