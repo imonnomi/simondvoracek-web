@@ -165,3 +165,16 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 @media (prefers-reduced-motion: reduce) {
   .slide { transition: none; }
 }
+
+/* Lightbox */
+.lightbox { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: rgba(8,8,8,0.97); }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: calc(100vw - 120px); max-height: calc(100vh - 100px); width: auto; height: auto; object-fit: contain; cursor: pointer; }
+.lb-btn { position: absolute; background: none; border: 0; color: var(--soft); font: 400 28px/1 var(--display); padding: 16px; cursor: pointer; transition: color 0.2s ease; }
+.lb-btn:hover { color: #fff; }
+.lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
+.lb-close { top: 8px; right: 8px; font-size: 34px; }
+.lb-count { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font: 500 12px var(--display); letter-spacing: 0.2em; color: var(--soft); }
+html.lb-open { overflow: hidden; }
+@media (max-width: 640px) { .lightbox img { max-width: 100vw; max-height: calc(100vh - 120px); } .lb-prev, .lb-next { top: auto; bottom: 4px; transform: none; } }
