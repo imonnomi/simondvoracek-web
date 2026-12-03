@@ -24,7 +24,7 @@ quote: ""
 quote_source: ""
 draft: false
 cover: ""
-home_image: ""
+home_image: "07.jpg"
 laurels: []
 stills:
   - image: "01.jpg"

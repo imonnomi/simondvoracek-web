@@ -178,3 +178,13 @@ blockquote cite { display: block; margin-top: 10px; font-size: 12px; font-style:
 .lb-count { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font: 500 12px var(--display); letter-spacing: 0.2em; color: var(--soft); }
 html.lb-open { overflow: hidden; }
 @media (max-width: 640px) { .lightbox img { max-width: 100vw; max-height: calc(100vh - 120px); } .lb-prev, .lb-next { top: auto; bottom: 4px; transform: none; } }
+
+/* Phones held upright: show whole frames instead of a tall crop */
+@media (max-width: 760px) and (orientation: portrait) {
+  .site-header.is-overlay { position: relative; }
+  .hero { display: grid; align-content: center; height: auto; min-height: calc(100svh - 110px); padding-bottom: 40px; overflow: visible; background: none; }
+  .slide { position: relative; grid-area: 1 / 1; aspect-ratio: 4 / 3; inset: auto; }
+  .hero-shade { display: none; }
+  .hero-bar { position: static; grid-area: 2 / 1; padding: 14px var(--edge) 0; flex-direction: column; align-items: flex-start; gap: 6px; text-shadow: none; }
+  .hero-dots button { width: 30px; }
+}
